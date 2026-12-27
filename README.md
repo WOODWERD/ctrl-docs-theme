@@ -43,7 +43,7 @@ Change it here and every product site picks it up on its next build.
    extra_css:
      - assets/woodwerd/woodwerd.css
    extra:
-     purpose: One line on what the tool does, as it reads in the All tools menu.
+     purpose: One line on what the tool does, shown in the header.
      version: v0.1.0
    ```
 
@@ -63,8 +63,9 @@ Change it here and every product site picks it up on its next build.
 | `overrides/assets/images/favicon.png`, `overrides/assets/woodwerd/favicon.svg`, `apple-touch-icon.png` | The WW button for browser tabs and home screens |
 | `overrides/assets/woodwerd/fonts/` | Inter and JetBrains Mono with their OFL licences |
 
-The menu's tool list repeats the one in ESP Ctrl, Cable Ctrl, File Ctrl, Box Ctrl and Tool Ctrl until the products
-share tokens and chrome. Change them all together.
+The menu isn't written here. It comes from the one list of tools in
+[WOODWERD.github.io](https://github.com/WOODWERD/WOODWERD.github.io), `tools/tools.json`. To change it, edit that list, then run
+`python3 tools/menu.py docs ../ctrl-docs-theme/overrides/main.html` from that repo and rebuild each docs site.
 
 Light-mode links use a darker amber (`#8A5F22`) because the brand amber is too light for
 text on cream.
