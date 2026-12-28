@@ -1,6 +1,10 @@
 {% extends "base.html" %}
 
 {#- Inter and JetBrains Mono ship in assets/woodwerd/fonts. Nothing comes from a CDN. -#}
+{% block htmltitle %}
+  {%- set home = {'cyd-case': '3D-printed case for the Cheap Yellow Display', 'cyd-flow-ctrl': 'Wispr Flow dictation button on a Cheap Yellow Display', 'cyd-media-ctrl': 'desk media remote on a Cheap Yellow Display', 'cyd-claude-ctrl': 'talk button for Claude on a Cheap Yellow Display', 'corsair-ctrl': 'Mac touch panel for the Corsair XENEON EDGE'} -%}
+  {%- if page.is_homepage and config.repo_name in home -%}<title>{{ config.site_name }}: {{ home[config.repo_name] }}</title>{%- else -%}{{ super() }}{%- endif -%}
+{% endblock %}
 {% block fonts %}{% endblock %}
 
 {#- The WW button. Material's own favicon path is overridden in assets/images/favicon.png. -#}
